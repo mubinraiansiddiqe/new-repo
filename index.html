@@ -3,9 +3,102 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My first github repository</title>
+    <title>Jamal Mother Pitha Ghar</title>
+    <style>
+        form .basic-info label {
+            display: block;
+            margin-top: 10px;
+        }
+    </style>
 </head>
 <body>
-    
+    <header>
+        <h1>Welcome to Jamal Mother Pitha Ghar</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!--<section id="home">
+        <h2>About Us</h2>
+        <p>Jamal Mother Pitha Ghar is a traditional eatery specializing in delicious pithas, a type of rice cake popular in Bangladesh. We take pride in using authentic recipes and fresh ingredients to bring you the best flavors.</p>
+    </section>
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <ul>
+            <li>Chitoi Pitha</li>
+            <li>Bhapa Pitha</li>
+            <li>Patishapta</li>
+            <li>Kalo Jamun</li>
+        </ul>
+    </section>
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Address: 123 Pitha Street, Dhaka, Bangladesh</p>
+        <p>Phone: +880 123 456 789</p>
+        <p>Email:
+            <a href="mailto:info@jamalmotherpithaghar.com">info@jamalmotherpithaghar.com</a>
+        </p>
+    </section> !-->
+
+    <main>
+            <section>
+                
+                <form action="">
+                    <label for="name">Your Name:</label><br>
+                    <input type="text" id="name" name="name" required><br><br>
+                    <label for="email">Your Email:</label><br>
+                    <input type="email" id="email" name="email" required><br><br>
+                    <fieldset>
+                        <legend>Pitha Info</legend>
+                        <input type="radio"name="pitha" id="chitoy" value="chitoi" required>
+                        <label for="chitoy">Chitoy</label>
+                        
+                        <input type="radio"name="pitha" id="bhapa" value="bhapa">
+                        <label for="bhapa">Bhapa</label>
+                        
+                        <input type="radio"name="pitha" id="patishapta" value="patishapta">
+                        <label for="patishapta">Patishapta</label>
+                        
+                        <input type="radio"name="pitha" id="kalojamun" value="kalojamun">
+                        <label for="kalojamun">Kalo Jamun</label>
+
+                    </fieldset>
+                    <fieldset>
+                        <legend>Vorta Selection</legend>
+                        <input type="checkbox" id="aloo" name="vorta" value="aloo">
+                        <label for="aloo">Aloo Vorta</label>
+
+                        <input type="checkbox" id="begun" name="vorta" value="begun">
+                        <label for="begun">Begun Vorta</label>
+
+                        <input type="checkbox" id="mashroom" name="vorta" value="mashroom">
+                        <label for="mashroom">Mashroom Vorta</label>
+
+                        <input type="checkbox" id="chicken" name="vorta" value="chicken">
+                        <label for="chicken">Chicken Vorta</label>
+
+                        <input type="checkbox" id="morich" name="vorta" value="morich">
+                        <label for="morich">Morich Vorta</label>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Extra Information</legend>
+                        <label for="specialrequests">Special Requests:</label><br>
+                        <textarea id="specialrequests" name="specialrequests" rows="4" cols="50" placeholder="Any special requests or dietary restrictions?"></textarea><br>
+                    </fieldset>
+                    <label for="feedback">We value your feedback! Please share your thoughts with us:</label><br>
+                    <textarea id="feedback" name="feedback" rows="4" cols="50" placeholder="Your feedback here..."></textarea><br>
+                    <input type="submit" value="Submit Feedback">
+                    <label for="reset"></label>
+                    <input type="reset" value="Reset Form">
+                </form>
+            </section>
+            <h2>Visit Us Today!</h2>
+            <p>Experience the authentic taste of traditional pithas at Jamal Mother Pitha Ghar. We look forward to serving you!</p>
+
+    </main>
 </body>
 </html>
