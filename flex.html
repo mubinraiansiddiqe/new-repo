@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Box</title>
+    <style>
+        .flex-container {
+            display: flex;
+            gap: 10px;
+        }
+        .flex-container div {
+            background-color: lightgray;
+            padding: 20px;
+            width: 100px;
+            text-align: center;
+            padding: 20px;
+            width: 150px;
+            height: 150px;
+            border: 4px solid rgb(238, 8, 161);
+        }
+        .user-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            
+        }
+        .user-container .div {
+            background-color: rgb(0, 243, 223);
+            padding: 10px;
+            width: 100px;
+            text-align: center;
+            border: 4px solid rgb(245, 0, 143);
+            justify-content: center;
+            border-radius: 10px;
+
+            height: 150px;
+            width: 150px;   
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Flex Box Example</h1>
+        <div class="flex-container">
+            <div style="background-color: lightblue; padding: 20px;">Item 1</div>
+            <div style="background-color: lightcoral; padding: 20px;">Item 2</div>
+            <div style="background-color: lightgreen; padding: 20px;">Item 3</div>
+        </div>
+        <div class="user-container">
+            <div class="div">user 1</div>
+            <div class="div">user 2</div>
+            <div class="div">user 3</div>
+            <div class="div">user 4</div>
+            <div class="div">user 5</div>
+            <div class="div">user 6</div>
+            <div class="div">user 7</div>
+            <div class="div">user 8</div>
+            <div class="div">user 9</div>
+            <div class="div">user 10</div>
+            <div class="div">user 11</div>
+            <div class="div">user 12</div>
+            <div class="div">user 13</div>
+            <div class="div">user 14</div>
+            <div class="div">user 15</div>
+            <div class="div">user 16</div>
+            <div class="div">user 17</div>
+            <div class="div">user 18</div>
+
+        </div>
+    </div>
+</body>
+</html>
