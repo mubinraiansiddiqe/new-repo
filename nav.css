@@ -1,0 +1,23 @@
+
+nav ul {
+    display: flex;
+    padding: 0;
+    margin: 30px;
+    font-size: larger;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+nav li {
+    font-weight: bold;
+    list-style: none;
+    margin-right: 20px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+}
+nav a:hover {
+    background-color: aquamarine;
+}
